@@ -18,5 +18,4 @@ public double get(String name,int id) {
 		emp.setSalary(2000);
    System.out.println(emp.get("sagar", 987));
 	}
-
 }
